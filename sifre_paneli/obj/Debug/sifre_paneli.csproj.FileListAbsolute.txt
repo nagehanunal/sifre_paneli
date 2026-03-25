@@ -1,0 +1,11 @@
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\bin\Debug\sifre_paneli.exe.config
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\bin\Debug\sifre_paneli.exe
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\bin\Debug\sifre_paneli.pdb
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.csproj.AssemblyReference.cache
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.Form1.resources
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.Properties.Resources.resources
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.csproj.GenerateResource.cache
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.csproj.CoreCompileInputs.cache
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.exe
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.pdb
+C:\Users\unaln\source\repos\sifre_paneli\sifre_paneli\obj\Debug\sifre_paneli.exe.config
